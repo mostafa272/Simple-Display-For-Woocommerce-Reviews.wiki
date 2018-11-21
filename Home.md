@@ -2,7 +2,7 @@
                               
 Welcome to the Simple Display For Woocommerce Reviews wiki!                   
                  
-The Simple Display For Woocommerce Reviews is a simple widget to display Woocommerce reviews with AJAX method. You can set the options of this plugin to fetch the reviews of the products based on their categories, their tags or their authors. Also, it has different options to set the ordering type, length of the reviews, number of the reviews, etc. Using AJAX method for loading more reviews has improved the performance of this plugin. It is very flexible with customizable settings.
+**The Simple Display For Woocommerce Reviews** is a simple widget to display Woocommerce reviews with AJAX method. You can set the options of this plugin to fetch the reviews of the products based on their categories, their tags or their authors. Also, it has different options to set the ordering type, length of the reviews, number of the reviews, etc. Using AJAX method for loading more reviews has improved the performance of this plugin. It is very flexible with customizable settings.
 
 
   **Some Features of this plugin:**
